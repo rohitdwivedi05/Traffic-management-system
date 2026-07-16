@@ -88,7 +88,7 @@ export const Sidebar = ({ activeTab, onTabChange }: SidebarProps) => {
           </p>
         </div>
         <p className="text-[10px] text-muted-foreground text-center mt-3">
-          Ajay Yadav
+    
         </p>
       </div>
     </motion.aside>
